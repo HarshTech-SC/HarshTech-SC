@@ -18,5 +18,5 @@ This profile is where I document my learning journey, share projects, and explor
 - ## Connect With Me
 LinkedIn: https://www.linkedin.com/in/harshithacgowda
 
-Fun fact
+Fun fact : 
  I can't drink coffee
